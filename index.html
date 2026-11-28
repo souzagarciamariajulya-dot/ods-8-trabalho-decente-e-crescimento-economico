@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -34,6 +35,7 @@
     <header class="cabecalho">
 
         <div class="identidade">
+
             <img
                 src="8_trabalho_decente_e_crescimento_economico (1).png"
                 alt="Logo do ODS 8"
@@ -44,6 +46,7 @@
                 <h2>ODS 8</h2>
                 <span>Trabalho Decente</span>
             </div>
+
         </div>
 
         <nav class="menu-principal" aria-label="Menu principal">
@@ -55,7 +58,7 @@
         </nav>
 
         <a
-            href="htsil.untps://bra.org/pt-br/sdgs/08"
+            href="https://brasil.un.org/pt-br/sdgs/08"
             target="_blank"
             rel="noopener noreferrer"
             class="botao-menu"
@@ -70,6 +73,7 @@
         <section id="inicio" class="inicio">
 
             <div class="conteudo">
+
                 <span class="subtitulo">
                     OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL
                 </span>
@@ -84,15 +88,13 @@
                 <a href="#objetivo" class="botao">
                     Conheça o objetivo
                 </a>
+
             </div>
 
             <img
-
-    src="meu.jpg"
-    alt="meu.jpg"
-    class="imagem-inicio"
->
-            
+                src="meu.jpg"
+                alt="Imagem representando o trabalho decente e o crescimento econômico"
+                class="imagem-inicio"
             >
 
         </section>
@@ -122,7 +124,6 @@
 
         </section>
 
-        
         <section id="metas">
 
             <h2>Conheça algumas metas</h2>
@@ -419,7 +420,6 @@
 
         <div class="rodape-conteudo">
 
-            <!-- IDENTIDADE -->
             <div class="rodape-identidade">
 
                 <img
@@ -532,6 +532,7 @@
 
             </div>
 
+        </div>
 
     </footer>
 
@@ -562,6 +563,7 @@
         const botaoFinalizar = document.getElementById("finalizarQuiz");
         const botaoRefazer = document.getElementById("refazerQuiz");
 
+        // ATUALIZAR PROGRESSO
         formulario.addEventListener("change", function () {
 
             const respondidas = Object.keys(respostas).filter(pergunta => {
@@ -588,6 +590,7 @@
 
         });
 
+        // CORRIGIR QUIZ
         function corrigirQuiz() {
 
             let pontos = 0;
@@ -658,8 +661,10 @@
 
         }
 
+        // FINALIZAR QUIZ
         botaoFinalizar.addEventListener("click", corrigirQuiz);
 
+        // REFAZER QUIZ
         function refazerDesafio() {
 
             formulario.reset();
@@ -690,6 +695,7 @@
 
         }
 
+        // BOTÃO REFAZER
         botaoRefazer.addEventListener("click", refazerDesafio);
 
     </script>
