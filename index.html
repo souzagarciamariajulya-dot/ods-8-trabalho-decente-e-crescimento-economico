@@ -563,7 +563,6 @@
         const botaoFinalizar = document.getElementById("finalizarQuiz");
         const botaoRefazer = document.getElementById("refazerQuiz");
 
-        // ATUALIZAR PROGRESSO
         formulario.addEventListener("change", function () {
 
             const respondidas = Object.keys(respostas).filter(pergunta => {
@@ -590,7 +589,7 @@
 
         });
 
-        // CORRIGIR QUIZ
+        
         function corrigirQuiz() {
 
             let pontos = 0;
@@ -661,10 +660,10 @@
 
         }
 
-        // FINALIZAR QUIZ
+        
         botaoFinalizar.addEventListener("click", corrigirQuiz);
 
-        // REFAZER QUIZ
+        
         function refazerDesafio() {
 
             formulario.reset();
@@ -695,7 +694,6 @@
 
         }
 
-        // BOTÃO REFAZER
         botaoRefazer.addEventListener("click", refazerDesafio);
 
     </script>
